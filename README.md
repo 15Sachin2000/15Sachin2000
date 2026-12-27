@@ -7,10 +7,10 @@
 
   <br /><br />
 
-  <a href="https://sachin-kanyal-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-sachin--kanyal.vercel.app-244be0?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/sachin-kanyal-15b636218/"><img src="https://img.shields.io/badge/LinkedIn-Sachin_Kanyal-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://leetcode.com/15Sachin2000"><img src="https://img.shields.io/badge/LeetCode-Knight_(1923)-FFA116?style=flat-square&logo=leetcode&logoColor=111827" alt="LeetCode Knight 1923" /></a>
-  <a href="mailto:2000sachinkanyal@gmail.com"><img src="https://img.shields.io/badge/Email-2000sachinkanyal%40gmail.com-111c34?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://sachin-kanyal-portfolio.vercel.app/"><img src="./assets/badge-portfolio.svg" alt="Portfolio: sachin-kanyal-portfolio.vercel.app" height="28" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/sachin-kanyal-15b636218/"><img src="./assets/badge-linkedin.svg" alt="LinkedIn: Sachin Kanyal" height="28" /></a>&nbsp;
+  <a href="https://leetcode.com/15Sachin2000"><img src="./assets/badge-leetcode.svg" alt="LeetCode Knight 1923" height="28" /></a>&nbsp;
+  <a href="mailto:2000sachinkanyal@gmail.com"><img src="./assets/badge-email.svg" alt="Email: 2000sachinkanyal@gmail.com" height="28" /></a>
 </div>
 
 <br />
@@ -93,7 +93,7 @@ Currently open to **SDE II / Senior Frontend, React Native, or Full-Stack** role
       <div align="center">
         <img src="https://raw.githubusercontent.com/15Sachin2000/computer-remote/main/docs/screenshots/media.png" alt="Computer Remote mobile media controls" height="250" />
         &nbsp;&nbsp;
-        <img src="https://raw.githubusercontent.com/15Sachin2000/computer-remote/main/docs/screenshots/tools.png" alt="Computer Remote tools and sensitivity controls" height="250" />
+        <img src="https://raw.githubusercontent.com/15Sachin2000/computer-remote/main/docs/screenshots/apps-demo.png" alt="Computer Remote searchable app launcher" height="250" />
       </div>
     </td>
     <td width="50%" valign="top">

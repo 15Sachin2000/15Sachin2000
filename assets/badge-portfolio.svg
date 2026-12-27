@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="166" height="30" viewBox="0 0 166 30" fill="none">
+  <rect x="0.5" y="0.5" width="165" height="29" rx="7" fill="#244be0" stroke="#3b66f5" stroke-width="1"/>
+  <path d="M18.5 10L24.5 20.5H12.5L18.5 10Z" fill="#ffffff"/>
+  <text x="33" y="19.5" fill="#dbeafe" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Portfolio</text>
+  <line x1="90" y1="8" x2="90" y2="22" stroke="#93c5fd" stroke-opacity="0.5" stroke-width="1"/>
+  <text x="100" y="19.5" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700">Live Site</text>
+</svg>
