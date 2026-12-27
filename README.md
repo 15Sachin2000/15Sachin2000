@@ -72,7 +72,7 @@ Currently open to **SDE II / Senior Frontend, React Native, or Full-Stack** role
       <a href="https://github.com/15Sachin2000/AstroCall/releases/download/v1.0.8/AstroCall-two-device-demo.mp4">Demo Video</a>
       <p>Local peer-to-peer Android video calling over Wi-Fi/Hotspot with <strong>zero cloud backend, STUN, or TURN</strong>. Built with React Native New Architecture (Fabric &amp; TurboModules) and native Kotlin (WebRTC, Android NSD, embedded WebSocket), hardware AEC/NS, draggable PiP swap, foreground ringing, and 25s ICE-restart recovery.</p>
       <p><code>React Native 0.89</code> <code>TypeScript</code> <code>Kotlin</code> <code>WebRTC</code> <code>Android NSD</code></p>
-      <div align="center"><img src="https://raw.githubusercontent.com/15Sachin2000/AstroCall/main/docs/screenshots/03-live-two-way-call.jpg" alt="AstroCall live two-way WebRTC video call" height="220" /></div>
+      <div align="center"><img src="https://raw.githubusercontent.com/15Sachin2000/AstroCall/main/docs/screenshots/02-room-lobby-and-discovery.jpg" alt="AstroCall room lobby and NSD auto-discovery" height="220" /></div>
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/15Sachin2000/ssb-command-prep">SSB Command Prep</a> · Live on Vercel</h4>
