@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="252" viewBox="0 0 1200 252" fill="none">
+  <defs>
+    <linearGradient id="bg-light" x1="0" y1="0" x2="1200" y2="252" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#f8f9fc"/>
+      <stop offset="100%" stop-color="#eef2ff"/>
+    </linearGradient>
+    <radialGradient id="glow-light" cx="0.90" cy="0.18" r="0.55">
+      <stop offset="0%" stop-color="#244be0" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#244be0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent-bar-light" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#244be0"/>
+      <stop offset="60%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#93c5fd" stop-opacity="0.3"/>
+    </linearGradient>
+    <pattern id="dots-light" x="0" y="0" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#64748b" fill-opacity="0.14"/>
+    </pattern>
+    <clipPath id="card-clip-light">
+      <rect width="1200" height="252" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card-clip-light)">
+    <rect width="1200" height="252" fill="url(#bg-light)"/>
+    <rect width="1200" height="252" fill="url(#dots-light)"/>
+    <rect width="1200" height="252" fill="url(#glow-light)"/>
+    <rect x="0" y="0" width="1200" height="4" fill="url(#accent-bar-light)"/>
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="250.5" rx="17.25" stroke="#d5deec" stroke-width="1.5"/>
+
+  <!-- Eyebrow -->
+  <text x="56" y="64" fill="#244be0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700" letter-spacing="1.6">SDE II · SYNAPTIC (VY-LABS) · GURUGRAM, INDIA</text>
+
+  <!-- Availability pill -->
+  <rect x="904" y="42" width="240" height="32" rx="16" fill="#ecfdf5" stroke="#86efac" stroke-width="1.2"/>
+  <circle cx="926" cy="58" r="4.5" fill="#15803d"/>
+  <text x="941" y="62.5" fill="#166534" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Open to SDE II / Senior roles</text>
+
+  <!-- Main Heading -->
+  <text x="56" y="130" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="54" font-weight="800" letter-spacing="-1.4">Sachin Kanyal</text>
+
+  <!-- Subtitle -->
+  <text x="56" y="170" fill="#39465a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="500">Frontend Platform, React Native (iOS &amp; Android) &amp; Full-Stack Engineer</text>
+
+  <!-- Divider -->
+  <line x1="56" y1="196" x2="1144" y2="196" stroke="#dbe2ed" stroke-width="1"/>
+
+  <!-- Footer chips -->
+  <text x="56" y="224" fill="#55647c" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5">
+    <tspan fill="#0f172a" font-weight="700">~4 yrs</tspan> shipping production systems   ·   <tspan fill="#0f172a" font-weight="700">IIIT Allahabad</tspan> B.Tech ECE '23 (8.49)   ·   <tspan fill="#0f172a" font-weight="700">LeetCode Knight</tspan> (1923 · 1,000+ solved)
+  </text>
+
+  <!-- Subtle corner emblem -->
+  <g transform="translate(1064, 102)" opacity="0.26">
+    <rect x="0" y="0" width="80" height="68" rx="12" stroke="#244be0" stroke-width="1.5"/>
+    <path d="M24 24L13 34L24 44" stroke="#244be0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M56 24L67 34L56 44" stroke="#244be0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M45 18L35 50" stroke="#1b38ad" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+</svg>
